@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صدقة جارية | رحم الله فتح أحمد علي الزناتي</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Amiri & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #061512;
+      --bg-card: #0d2520;
+      --gold: #d4af37;
+      --gold-light: #f0d78c;
+      --text-main: #f4f1e6;
+      --text-muted: #b8c7c2;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.09) 0%, transparent 35%),
+        radial-gradient(circle at 88% 18%, rgba(22, 84, 70, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 50% 92%, rgba(212, 175, 55, 0.06) 0%, transparent 45%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-amiri {
+      font-family: 'Amiri', serif;
+    }
+
+    .islamic-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.05'%3E%3Cpath d='M32 0l8 24 24 8-24 8-8 24-8-24-24-8 24-8z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .card-surface {
+      background: linear-gradient(145deg, rgba(14, 38, 33, 0.94), rgba(9, 26, 22, 0.96));
+      border: 1px solid rgba(212, 175, 55, 0.24);
+      backdrop-filter: blur(10px);
+    }
+
+    .gold-glow {
+      box-shadow: 0 0 32px rgba(212, 175, 55, 0.16), inset 0 0 20px rgba(212, 175, 55, 0.06);
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #f0d78c 0%, #d4af37 55%, #b58d24 100%);
+      color: #081915;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .gold-btn:hover {
+      box-shadow: 0 6px 22px rgba(212, 175, 55, 0.35);
+    }
+
+    .gold-btn:active {
+      transform: scale(0.96);
+    }
+
+    .page-section {
+      display: none;
+      animation: fadeSlide 0.35s ease;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .float-slow {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="islamic-pattern antialiased selection:bg-[#d4af37] selection:text-[#061512]">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-[#102e28] border border-[#d4af37]/60 text-[#f0d78c] text-sm font-semibold shadow-2xl transition-all duration-300 text-center max-w-[90vw]"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-[#061512]/90 backdrop-blur-md border-b border-[#d4af37]/20">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center justify-between">
+        <button type="button" data-nav="home" class="nav-trigger flex items-center gap-2.5 text-right cursor-pointer">
+          <svg class="w-9 h-9 float-slow shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M40.5 8.5C28.6 10.7 19.6 21.1 19.6 33.6c0 14.1 11.4 25.5 25.5 25.5 4.2 0 8.1-1 11.6-2.8-3.8 3.6-8.9 5.8-14.6 5.8-13.8 0-25-11.2-25-25 0-12.1 8.6-22.2 20-24.5 1.1-.2 2.3-.4 3.4-.5z" fill="#f0d78c"/>
+            <path d="M46 18l1.6 4.1 4.4.3-3.4 2.8 1.1 4.2-3.7-2.4-3.7 2.4 1.1-4.2-3.4-2.8 4.4-.3L46 18z" fill="#d4af37"/>
+          </svg>
+          <div>
+            <span class="block text-base sm:text-lg font-extrabold text-[#f0d78c] leading-tight">صدقة جارية</span>
+            <span class="block text-[11px] text-[#b8c7c2]">على روح فتح أحمد علي الزناتي</span>
+          </div>
+        </button>
+
+        <!-- Decorative Lantern on mobile -->
+        <svg class="w-8 h-8 md:hidden float-slow" style="animation-delay: 0.8s;" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="32" y1="2" x2="32" y2="10" stroke="#d4af37" stroke-width="2"/>
+          <circle cx="32" cy="12" r="3" stroke="#f0d78c" stroke-width="2"/>
+          <path d="M24 20h16l4 6H20l4-6z" fill="#d4af37"/>
+          <path d="M21 26h22l-3 22H24L21 26z" fill="#18473e" stroke="#f0d78c" stroke-width="2"/>
+          <circle cx="32" cy="36" r="4" fill="#f0d78c"/>
+        </svg>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav aria-label="التنقل الرئيسي" class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0">
+        <button type="button" data-nav="home" class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer">
+          رحلة 30 يوم
+        </button>
+        <button type="button" data-nav="tasbeeh" class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer">
+          السبحة الإلكترونية
+        </button>
+        <button type="button" data-nav="adhkar" class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer">
+          أذكار وأدعية
+        </button>
+        <button type="button" data-nav="harvest" class="nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer">
+          حصاد اليوم
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-8 sm:py-10 min-h-[75vh]">
+
+    <!-- ===================================== -->
+    <!-- PAGE 1: HOME (DEDICATION + 30 DAYS)   -->
+    <!-- ===================================== -->
+    <section id="page-home" class="page-section active space-y-6">
+      <div class="card-surface rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden gold-glow">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/35 text-[#f0d78c] text-xs sm:text-sm font-semibold mb-6">
+          <span>صدقة جارية لوجه الله تعالى • رمضان المبارك</span>
+        </div>
+
+        <!-- Islamic Gold Portrait Frame -->
+        <div class="relative w-44 h-44 sm:w-52 sm:h-52 mx-auto mb-4">
+          <!-- Outer ornamental SVG ring -->
+          <svg class="absolute -inset-3 w-[calc(100%+24px)] h-[calc(100%+24px)] text-[#d4af37]/50" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="110" cy="110" r="102" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/>
+            <circle cx="110" cy="110" r="95" stroke="currentColor" stroke-width="1"/>
+          </svg>
+          <div class="relative w-full h-full rounded-full bg-gradient-to-tr from-[#b58d24] via-[#f0d78c] to-[#d4af37] p-[5px] shadow-2xl">
+            <div class="w-full h-full rounded-full overflow-hidden bg-[#0a211c] border-2 border-[#0a211c] flex items-center justify-center relative">
+              <img
+                id="grandpaImg"
+                src="928224419_4547391288817107_3406908465685274961_n (1).jpeg"
+                alt="فتح أحمد علي الزناتي"
+                class="w-full h-full object-cover object-top"
+                onerror="this.classList.add('hidden'); document.getElementById('grandpaImgFallback').classList.remove('hidden');"
+              />
+              <!-- Clean Islamic Crescent Fallback -->
+              <div id="grandpaImgFallback" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-[#0a211c] text-[#f0d78c] p-4">
+                <svg class="w-16 h-16 mb-2" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M40.5 8.5C28.6 10.7 19.6 21.1 19.6 33.6c0 14.1 11.4 25.5 25.5 25.5 4.2 0 8.1-1 11.6-2.8-3.8 3.6-8.9 5.8-14.6 5.8-13.8 0-25-11.2-25-25 0-12.1 8.6-22.2 20-24.5 1.1-.2 2.3-.4 3.4-.5z" fill="currentColor"/>
+                  <path d="M46 18l1.6 4.1 4.4.3-3.4 2.8 1.1 4.2-3.7-2.4-3.7 2.4 1.1-4.2-3.4-2.8 4.4-.3L46 18z" fill="#d4af37"/>
+                </svg>
+                <span class="font-amiri text-base font-bold text-[#f0d78c]">فتح أحمد علي الزناتي</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Required Prominent Texts -->
+        <h1 class="font-amiri text-3xl sm:text-5xl font-bold text-[#f0d78c] mb-3 leading-snug">
+          رحم الله فتح أحمد علي الزناتي
+        </h1>
+
+        <p class="font-amiri text-xl sm:text-2xl text-[#ffffff] mb-6 leading-relaxed">
+          لا تنسوا فتح أحمد علي الزناتي من صالح دعائكم
+        </p>
+
+        <!-- Ornamental Divider -->
+        <div class="flex items-center justify-center gap-3 max-w-xs mx-auto mb-6">
+          <div class="h-px flex-1 bg-gradient-to-l from-[#d4af37]/60 to-transparent"></div>
+          <span class="text-[#d4af37] text-sm">✦</span>
+          <div class="h-px flex-1 bg-gradient-to-r from-[#d4af37]/60 to-transparent"></div>
+        </div>
+
+        <!-- Ameen Button & Counter -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button id="ameenBtn" type="button" class="gold-btn px-8 py-3.5 rounded-2xl font-bold text-base shadow-lg flex items-center gap-2 cursor-pointer">
+            <span>آمين</span>
+            <span aria-hidden="true">🤲</span>
+          </button>
+          <div class="px-6 py-3.5 rounded-2xl bg-[#071714] border border-[#d4af37]/30 text-sm text-[#b8c7c2]">
+            عدد الدعوات المسجّلة:
+            <span id="ameenCount" class="font-extrabold text-[#f0d78c] text-lg mr-1">0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 30 Days Tracker (Main Core Section) -->
+      <div class="card-surface rounded-3xl p-5 sm:p-8 gold-glow">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#f0d78c] flex items-center gap-2">
+              <span>🌙</span> رحلة الـ 30 يوماً في رمضان
+            </h2>
+            <p class="text-xs sm:text-sm text-[#b8c7c2] mt-1">صدقة جارية على روح جدو فتح أحمد علي الزناتي — اضغط على أي يوم لقراءة رسالة اليوم</p>
+          </div>
+          <span id="progressLabel" class="text-sm font-bold text-[#f0d78c]">اليوم 1 من 30</span>
+        </div>
+
+        <!-- Days Grid -->
+        <div id="daysGrid" class="grid grid-cols-6 sm:grid-cols-10 gap-2 mb-6">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Selected Day Card -->
+        <div class="rounded-2xl bg-[#071714] border border-[#d4af37]/35 p-5 sm:p-6 space-y-3">
+          <div class="flex items-center justify-between gap-3">
+            <span id="selectedDayBadge" class="inline-block w-fit px-4 py-1 rounded-full bg-[#d4af37]/20 text-[#f0d78c] text-sm font-bold">
+              1 رمضان
+            </span>
+          </div>
+          <p id="selectedDayMessage" class="font-amiri text-xl sm:text-2xl text-[#f4f1e6] leading-relaxed"></p>
+        </div>
+      </div>
+
+      <!-- Featured Duas for the Deceased -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="card-surface rounded-2xl p-6">
+          <h2 class="text-sm font-bold text-[#d4af37] mb-2">دعاء بالمغفرة والرحمة</h2>
+          <p class="font-amiri text-xl leading-relaxed text-[#f4f1e6]">
+            "اللهم اغفر له وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسّع مدخله، واغسله بالماء والثلج والبرد، ونقّه من الخطايا كما ينقى الثوب الأبيض من الدنس."
+          </p>
+        </div>
+        <div class="card-surface rounded-2xl p-6">
+          <h2 class="text-sm font-bold text-[#d4af37] mb-2">دعاء بالنور والسكينة</h2>
+          <p class="font-amiri text-xl leading-relaxed text-[#f4f1e6]">
+            "اللهم اجعل قبره روضة من رياض الجنة، ولا تجعله حفرة من حفر النار، اللهم أنزل على قبره الضياء والنور والفسحة والسرور يا أرحم الراحمين."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- PAGE 2: ELECTRONIC TASBEEH            -->
+    <!-- ===================================== -->
+    <section id="page-tasbeeh" class="page-section">
+      <div class="card-surface rounded-3xl p-6 sm:p-10 max-w-2xl mx-auto text-center gold-glow">
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#f0d78c] mb-2">السبحة الإلكترونية</h2>
+        <p class="text-sm text-[#b8c7c2] mb-6">اختر الذكر ثم اضغط على العداد للتسبيح مع حفظ تلقائي</p>
+
+        <!-- Dhikr Selector -->
+        <div id="dhikrButtons" class="flex flex-wrap justify-center gap-2 mb-7">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Active Dhikr Display -->
+        <div class="rounded-2xl bg-[#071714] border border-[#d4af37]/30 px-4 py-3 mb-6">
+          <span id="currentDhikrText" class="font-amiri text-2xl text-[#f0d78c]">سبحان الله</span>
+        </div>
+
+        <!-- Counter Circle Button -->
+        <button id="tasbeehBtn" type="button" class="w-48 h-48 sm:w-56 sm:h-56 mx-auto rounded-full bg-gradient-to-b from-[#153b33] to-[#081b17] border-4 border-[#d4af37] shadow-[0_0_45px_rgba(212,175,55,0.22)] flex flex-col items-center justify-center active:scale-95 transition cursor-pointer select-none">
+          <span id="tasbeehCount" class="text-5xl sm:text-6xl font-extrabold text-[#f0d78c] tabular-nums">0</span>
+          <span class="text-xs text-[#b8c7c2] mt-2">اضغط للتسبيح</span>
+        </button>
+
+        <!-- Stats & Reset -->
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-4">
+          <div class="px-4 py-2 rounded-xl bg-[#071714] border border-[#d4af37]/25 text-xs text-[#b8c7c2]">
+            إجمالي التسبيحات: <span id="totalTasbeeh" class="text-[#f0d78c] font-bold text-sm">0</span>
+          </div>
+          <button id="resetTasbeehBtn" type="button" class="px-5 py-2 rounded-xl bg-red-950/60 hover:bg-red-900/70 border border-red-400/30 text-red-200 text-xs font-bold transition cursor-pointer">
+            تصفير العداد
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- PAGE 3: ADHKAR & DUAS TABS            -->
+    <!-- ===================================== -->
+    <section id="page-adhkar" class="page-section">
+      <div class="card-surface rounded-3xl p-5 sm:p-8 gold-glow">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#f0d78c]">أذكار وأدعية</h2>
+            <p class="text-xs sm:text-sm text-[#b8c7c2] mt-1">يتغيّر لون البطاقة عند إتمام العدد المطلوب ويُحفظ تلقائياً</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist">
+            <button type="button" data-tab="morning" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold border cursor-pointer">أذكار الصباح</button>
+            <button type="button" data-tab="evening" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold border cursor-pointer">أذكار المساء</button>
+            <button type="button" data-tab="duas" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold border cursor-pointer">أدعية مختصرة</button>
+          </div>
+        </div>
+
+        <div id="adhkarContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- PAGE 4: DAILY HARVEST (GOOD DEEDS)    -->
+    <!-- ===================================== -->
+    <section id="page-harvest" class="page-section">
+      <!-- Daily Good Deeds Log -->
+      <div class="card-surface rounded-3xl p-5 sm:p-8 max-w-3xl mx-auto gold-glow">
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#f0d78c] flex items-center gap-2">
+              <span>✨</span> حصاد اليوم
+            </h2>
+            <p class="text-xs sm:text-sm text-[#b8c7c2] mt-1">سجّل الأعمال الصالحة أو الحاجات الوحشة التي ابتعدت عنها اليوم</p>
+          </div>
+          <div class="text-center px-4 py-2 rounded-2xl bg-[#071714] border border-[#d4af37]/30 shrink-0">
+            <span id="deedsTotalCount" class="block text-xl font-extrabold text-[#f0d78c] leading-none">0</span>
+            <span class="text-[10px] text-[#b8c7c2]">عمل مسجّل</span>
+          </div>
+        </div>
+
+        <form id="deedForm" class="space-y-3 mb-5">
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" data-type="good" class="deed-type-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold border cursor-pointer">
+              عمل صالح عملته 🌟
+            </button>
+            <button type="button" data-type="avoid" class="deed-type-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold border cursor-pointer">
+              أمر سيء ابتعدت عنه 🛡️
+            </button>
+          </div>
+          <div class="flex gap-2">
+            <input
+              id="deedInput"
+              type="text"
+              placeholder="مثال: قراءة صفحة قرآن، صدقة، بر والدين..."
+              class="flex-1 px-4 py-3 rounded-xl bg-[#071714] border border-[#d4af37]/30 text-[#f4f1e6] placeholder-[#7f948e] text-sm focus:outline-none focus:border-[#f0d78c]"
+            />
+            <button type="submit" class="gold-btn px-6 py-3 rounded-xl font-bold text-sm cursor-pointer shrink-0">
+              إضافة
+            </button>
+          </div>
+        </form>
+
+        <div id="deedsList" class="space-y-2.5 max-h-80 overflow-y-auto pr-1">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[#d4af37]/20 bg-[#040f0d]/90 py-8 px-4 text-center">
+    <p class="text-xs text-[#b8c7c2] tracking-widest">
+      by <span class="text-[#f0d78c] font-bold">eng mariem zanaty</span>
+    </p>
+  </footer>
+
+  <script>
+    // ===========================
+    // Data Definitions
+    // ===========================
+    const DHIKR_OPTIONS = [
+      "سبحان الله",
+      "الحمد لله",
+      "الله أكبر",
+      "أستغفر الله",
+      "لا إله إلا الله",
+      "اللهم صلِ على نبينا محمد"
+    ];
+
+    const ADHKAR_DATA = {
+      morning: [
+        { id: "m1", text: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ.", target: 1 },
+        { id: "m2", text: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.", target: 100 },
+        { id: "m3", text: "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.", target: 3 },
+        { id: "m4", text: "رَضِيتُ بِاللَّهِ رَبَّاً، وَبِالإِسْلاَمِ دِينَاً، وَبِمُحَمَّدٍ ﷺ نَبِيَّاً.", target: 3 },
+        { id: "m5", text: "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.", target: 1 },
+        { id: "m6", text: "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً.", target: 1 }
+      ],
+      evening: [
+        { id: "e1", text: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ.", target: 1 },
+        { id: "e2", text: "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.", target: 3 },
+        { id: "e3", text: "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.", target: 3 },
+        { id: "e4", text: "حَسْبِيَ اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.", target: 7 },
+        { id: "e5", text: "اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ... (سيد الاستغفار).", target: 1 },
+        { id: "e6", text: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ.", target: 3 }
+      ],
+      duas: [
+        { id: "d1", text: "اللهم اغفر لـ فتح أحمد علي الزناتي وارحمه، وعافه واعفُ عنه، وأكرم نزله ووسّع مدخله.", target: 1 },
+        { id: "d2", text: "اللهم اجعل قبر فتح أحمد علي الزناتي روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.", target: 1 },
+        { id: "d3", text: "اللهم أنزل على قبره الضياء والنور والفسحة والسرور، واجعل هذا العمل في ميزان حسناته.", target: 1 },
+        { id: "d4", text: "اللهم إن كان محسناً فزد في حسناته، وإن كان مسيئاً فتجاوز عن سيئاته برحمتك يا أرحم الراحمين.", target: 1 },
+        { id: "d5", text: "اللهم ارحم موتانا وموتى المسلمين أجمعين، واجعل الفردوس الأعلى مستقرهم.", target: 3 },
+        { id: "d6", text: "اللهم إنك عفو تحب العفو فاعفُ عنّا وعن فتح أحمد علي الزناتي ووالدينا.", target: 3 }
+      ]
+    };
+
+    const JOURNEY_MESSAGES = [
+      { msg: "1 رمضان: جدّد نيتك لله واجعل هذا الشهر كله صدقة جارية على روح فتح أحمد علي الزناتي." },
+      { msg: "2 رمضان: قليل دائم من الذكر والقرآن خير من كثير منقطع. ابدأ ولو بعشر دقائق." },
+      { msg: "3 رمضان: الصيام الحقيقي صيام القلب واللسان عمّا لا يرضي الله." },
+      { msg: "4 رمضان: خصّص دعوة صادقة للمرحوم عند الإفطار فدعوة الصائم لا تُرد." },
+      { msg: "5 رمضان: بادر بصدقة ولو يسيرة اليوم بنية أن يصل أجرها إليه." },
+      { msg: "6 رمضان: ركعتان في سكون الليل تملأ قلبك طمأنينة وسكينة." },
+      { msg: "7 رمضان: أكثِر من الاستغفار اليوم فهو مفتاح الفرج والرزق." },
+      { msg: "8 رمضان: الكلمة الطيبة والابتسامة في وجه أهلك صدقة عظيمة." },
+      { msg: "9 رمضان: اقرأ ما تيسر من القرآن بتدبّر واهدِ ثواب قراءتك للمرحوم." },
+      { msg: "10 رمضان: مضى الثلث الأول! اللهم ارحم أمواتنا واجعل رحمتك تظلهم في قبورهم." },
+      { msg: "11 رمضان: سامح من أخطأ في حقك لوجه الله لينشرح صدرك." },
+      { msg: "12 رمضان: حافظ على أذكار الصباح والمساء فهي حصنك المنيع." },
+      { msg: "13 رمضان: صِل رحمك اليوم بمكالمة أو رسالة قصيرة تبهج قلوبهم." },
+      { msg: "14 رمضان: اجعل لسانك رطباً بذكر الله طوال اليوم." },
+      { msg: "15 رمضان: منتصف رمضان! قيّم همتك وجدّد العزم على الخير." },
+      { msg: "16 رمضان: البرّ والصلة من أعظم القربات في هذا الشهر الكريم." },
+      { msg: "17 رمضان: أكثر من الصلاة على نبينا محمد ﷺ لتُفرّج همومك." },
+      { msg: "18 رمضان: تذكّر أن الدعاء للغير بظهر الغيب يردّه الملك لك بمثله." },
+      { msg: "19 رمضان: اغتنم هدوء السحر في طلب المغفرة والرحمة." },
+      { msg: "20 رمضان: اللهم اغفر لنا ما مضى وأعنّا على ما بقي من أيام الخير." },
+      { msg: "21 رمضان: بدأت العشر الأواخر! اجتهد في قيام الليل والدعاء بصدق ويقين." },
+      { msg: "22 رمضان: لعلها تكون ليلة القدر! لا تفوّت لحظة في الذكر والدعاء." },
+      { msg: "23 رمضان: اغتنم أوقات الإجابة: السجود، بين الأذان والإقامة، وقبل الغروب." },
+      { msg: "24 رمضان: ما زالت الفرصة أمامك، تدارك ما فات بعمل صالح مخلص." },
+      { msg: "25 رمضان: خصّص ورداً من التسبيح والتهليل بنية الصدقة الجارية." },
+      { msg: "26 رمضان: أكثر من الدعاء بالثبات وحسن الخاتمة لنا ولكل من نحب." },
+      { msg: "27 رمضان: اجعل هذه الليلة عامرة بالقرآن والذكر والصدقة." },
+      { msg: "28 رمضان: أحسن الختام، فالعبرة بخواتيم الأعمال." },
+      { msg: "29 رمضان: لا تترك الدعاء لمن رحلوا عن الدنيا فهم يفرحون بدعائنا." },
+      { msg: "30 رمضان: اللهم تقبّل كل عمل صالح في هذا الشهر، واجعله نوراً ورحمة على روح فتح أحمد علي الزناتي." }
+    ];
+
+    // ===========================
+    // LocalStorage State
+    // ===========================
+    const STORAGE_KEY = "sadaqa_fath_ahmed_ali_zanaty_v3";
+
+    const defaultState = {
+      activePage: "home",
+      ameenCount: 0,
+      tasbeehCount: 0,
+      totalTasbeeh: 0,
+      currentDhikr: DHIKR_OPTIONS[0],
+      adhkarProgress: {},
+      selectedDay: 1,
+      deeds: []
+    };
+
+    let state = loadState();
+    let activeTab = "morning";
+    let selectedDeedType = "good";
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (!saved) return { ...defaultState };
+        const parsed = JSON.parse(saved);
+        delete parsed.customPhoto;
+        return { ...defaultState, ...parsed };
+      } catch (e) {
+        return { ...defaultState };
+      }
+    }
+
+    function saveState() {
+      try {
+        const toSave = { ...state };
+        delete toSave.customPhoto;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 2400);
+    }
+
+    // ===========================
+    // SPA Navigation
+    // ===========================
+    function switchPage(pageId) {
+      const validPages = ["home", "tasbeeh", "adhkar", "harvest"];
+      const target = validPages.includes(pageId) ? pageId : "home";
+
+      document.querySelectorAll(".page-section").forEach((sec) => {
+        sec.classList.toggle("active", sec.id === `page-${target}`);
+      });
+
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        const isActive = btn.dataset.nav === target;
+        btn.className = "nav-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition cursor-pointer " + (
+          isActive
+            ? "bg-[#d4af37] text-[#061512] shadow"
+            : "text-[#b8c7c2] hover:text-[#f0d78c] hover:bg-[#0d2520]"
+        );
+      });
+
+      state.activePage = target;
+      saveState();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll(".nav-trigger, .nav-btn").forEach((el) => {
+      el.addEventListener("click", () => {
+        const target = el.dataset.nav;
+        if (target) switchPage(target);
+      });
+    });
+
+    // ===========================
+    // 1. Ameen Counter
+    // ===========================
+    function renderAmeen() {
+      document.getElementById("ameenCount").textContent = state.ameenCount;
+    }
+
+    document.getElementById("ameenBtn").addEventListener("click", () => {
+      state.ameenCount += 1;
+      saveState();
+      renderAmeen();
+      if (navigator.vibrate) navigator.vibrate(25);
+      showToast("آمين يا رب العالمين — تقبّل الله دعاءك لـ فتح أحمد علي الزناتي 🤲");
+    });
+
+    // ===========================
+    // 2. Electronic Tasbeeh
+    // ===========================
+    function renderTasbeeh() {
+      const dhikrContainer = document.getElementById("dhikrButtons");
+      dhikrContainer.innerHTML = "";
+
+      DHIKR_OPTIONS.forEach((dhikr) => {
+        const active = state.currentDhikr === dhikr;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = dhikr;
+        btn.className = "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition cursor-pointer " + (
+          active
+            ? "bg-[#d4af37]/25 text-[#f0d78c] border-[#d4af37]"
+            : "bg-[#071714] text-[#b8c7c2] border-[#d4af37]/20 hover:border-[#d4af37]/50"
+        );
+        btn.addEventListener("click", () => {
+          state.currentDhikr = dhikr;
+          saveState();
+          renderTasbeeh();
+        });
+        dhikrContainer.appendChild(btn);
+      });
+
+      document.getElementById("currentDhikrText").textContent = state.currentDhikr;
+      document.getElementById("tasbeehCount").textContent = state.tasbeehCount;
+      document.getElementById("totalTasbeeh").textContent = state.totalTasbeeh;
+    }
+
+    document.getElementById("tasbeehBtn").addEventListener("click", () => {
+      state.tasbeehCount += 1;
+      state.totalTasbeeh += 1;
+      saveState();
+      renderTasbeeh();
+      if (navigator.vibrate) navigator.vibrate(20);
+    });
+
+    document.getElementById("resetTasbeehBtn").addEventListener("click", () => {
+      state.tasbeehCount = 0;
+      saveState();
+      renderTasbeeh();
+      showToast("تم تصفير العداد الحالي");
+    });
+
+    // ===========================
+    // 3. Adhkar & Duas Tabs
+    // ===========================
+    function renderAdhkar() {
+      document.querySelectorAll(".tab-btn").forEach((b) => {
+        const active = b.dataset.tab === activeTab;
+        if (active) {
+          b.className = "tab-btn px-4 py-2.5 rounded-xl text-sm font-bold border border-[#d4af37] bg-[#d4af37]/20 text-[#f0d78c] cursor-pointer";
+        } else {
+          b.className = "tab-btn px-4 py-2.5 rounded-xl text-sm font-bold border border-[#d4af37]/25 bg-[#071714] text-[#b8c7c2] cursor-pointer";
+        }
+      });
+
+      const container = document.getElementById("adhkarContainer");
+      container.innerHTML = "";
+
+      const items = ADHKAR_DATA[activeTab] || [];
+      items.forEach((item) => {
+        const current = state.adhkarProgress[item.id] || 0;
+        const completed = current >= item.target;
+
+        const card = document.createElement("div");
+        card.className = "rounded-2xl p-5 border flex flex-col justify-between gap-4 transition " + (
+          completed
+            ? "bg-[#174238]/75 border-[#d4af37]"
+            : "bg-[#071714] border-[#d4af37]/25"
+        );
+
+        card.innerHTML = `
+          <p class="font-amiri text-xl leading-relaxed ${completed ? 'text-[#f0d78c]' : 'text-[#f4f1e6]'}">${item.text}</p>
+          <div class="flex items-center justify-between pt-2 border-t border-[#d4af37]/15">
+            <span class="text-xs font-semibold ${completed ? 'text-[#f0d78c]' : 'text-[#b8c7c2]'}">
+              ${completed ? 'تم إتمام الذكر ✓' : `التكرار: ${current} / ${item.target}`}
+            </span>
+            <button type="button" class="px-4 py-2 rounded-xl text-xs font-bold cursor-pointer transition ${completed ? 'bg-[#d4af37]/25 text-[#f0d78c] border border-[#d4af37]/60' : 'gold-btn'}">
+              ${completed ? 'إعادة' : 'سبّح'}
+            </button>
+          </div>
+        `;
+
+        card.querySelector("button").addEventListener("click", () => {
+          if (completed) {
+            state.adhkarProgress[item.id] = 0;
+          } else {
+            state.adhkarProgress[item.id] = current + 1;
+            if (navigator.vibrate) navigator.vibrate(15);
+          }
+          saveState();
+          renderAdhkar();
+        });
+
+        container.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeTab = btn.dataset.tab;
+        renderAdhkar();
+      });
+    });
+
+    // ===========================
+    // 4. 30-Day Journey & Deeds
+    // ===========================
+    function renderDays() {
+      const grid = document.getElementById("daysGrid");
+      grid.innerHTML = "";
+
+      for (let d = 1; d <= 30; d++) {
+        const isSelected = state.selectedDay === d;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = d;
+        btn.className = "py-2 rounded-xl text-sm font-bold transition cursor-pointer border " + (
+          isSelected
+            ? "bg-[#d4af37] text-[#061512] border-[#f0d78c] shadow-md scale-105"
+            : "bg-[#071714] text-[#b8c7c2] border-[#d4af37]/20 hover:border-[#d4af37]/50"
+        );
+
+        btn.addEventListener("click", () => {
+          state.selectedDay = d;
+          saveState();
+          renderDays();
+        });
+
+        grid.appendChild(btn);
+      }
+
+      const dayNum = state.selectedDay;
+      const dayInfo = JOURNEY_MESSAGES[dayNum - 1];
+      document.getElementById("selectedDayBadge").textContent = `${dayNum} رمضان`;
+      document.getElementById("selectedDayMessage").textContent = dayInfo.msg;
+      document.getElementById("progressLabel").textContent = `اليوم ${dayNum} من 30`;
+    }
+
+    function renderDeedTypeButtons() {
+      document.querySelectorAll(".deed-type-btn").forEach((b) => {
+        if (b.dataset.type === selectedDeedType) {
+          b.className = "deed-type-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold border border-[#d4af37] bg-[#d4af37]/20 text-[#f0d78c] cursor-pointer";
+        } else {
+          b.className = "deed-type-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold border border-[#d4af37]/25 bg-[#071714] text-[#b8c7c2] cursor-pointer";
+        }
+      });
+    }
+
+    document.querySelectorAll(".deed-type-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedDeedType = btn.dataset.type;
+        renderDeedTypeButtons();
+      });
+    });
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+      })[m]);
+    }
+
+    function renderDeeds() {
+      const list = document.getElementById("deedsList");
+      list.innerHTML = "";
+      document.getElementById("deedsTotalCount").textContent = state.deeds.length;
+
+      if (state.deeds.length === 0) {
+        list.innerHTML = `<p class="text-center text-sm text-[#7f948e] py-6 border border-dashed border-[#d4af37]/20 rounded-2xl">لا توجد أعمال مسجّلة بعد.. ابدأ الآن بإضافة أول عمل صالح اليوم 🌙</p>`;
+        return;
+      }
+
+      state.deeds.forEach((deed) => {
+        const row = document.createElement("div");
+        row.className = "flex items-center justify-between gap-2 p-3 rounded-xl bg-[#071714] border border-[#d4af37]/20";
+
+        const badge = deed.type === "good"
+          ? `<span class="text-[11px] px-2 py-0.5 rounded-md bg-[#1a4d42] text-[#f0d78c] shrink-0">عمل صالح</span>`
+          : `<span class="text-[11px] px-2 py-0.5 rounded-md bg-[#4a2b1d] text-[#f4d4b0] shrink-0">ابتعاد عن سوء</span>`;
+
+        const left = document.createElement("div");
+        left.className = "flex items-center gap-2 min-w-0 flex-1";
+        left.innerHTML = `
+          <button type="button" class="w-6 h-6 rounded-full border flex items-center justify-center shrink-0 cursor-pointer ${deed.done ? 'bg-[#d4af37] border-[#d4af37] text-[#061512]' : 'border-[#d4af37]/40 text-transparent'}" aria-label="تحديد كمكتمل">✓</button>
+          ${badge}
+          <span class="text-sm truncate ${deed.done ? 'line-through text-[#7f948e]' : 'text-[#f4f1e6]'}">${escapeHtml(deed.text)}</span>
+        `;
+
+        left.querySelector("button").addEventListener("click", () => {
+          deed.done = !deed.done;
+          saveState();
+          renderDeeds();
+        });
+
+        const delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.textContent = "حذف";
+        delBtn.className = "text-xs text-[#e3a39a] hover:text-red-300 px-2 py-1 rounded-lg cursor-pointer shrink-0";
+        delBtn.addEventListener("click", () => {
+          state.deeds = state.deeds.filter((d) => d.id !== deed.id);
+          saveState();
+          renderDeeds();
+        });
+
+        row.appendChild(left);
+        row.appendChild(delBtn);
+        list.appendChild(row);
+      });
+    }
+
+    document.getElementById("deedForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("deedInput");
+      const text = input.value.trim();
+      if (!text) {
+        showToast("اكتب العمل أولاً من فضلك");
+        return;
+      }
+      state.deeds.unshift({
+        id: Date.now(),
+        type: selectedDeedType,
+        text,
+        done: true
+      });
+      input.value = "";
+      saveState();
+      renderDeeds();
+      showToast("تقبّل الله منك وجعله في ميزان حسناتك ✨");
+    });
+
+    // ===========================
+    // Initial Render
+    // ===========================
+    switchPage(state.activePage || "home");
+    renderAmeen();
+    renderTasbeeh();
+    renderAdhkar();
+    renderDays();
+    renderDeedTypeButtons();
+    renderDeeds();
+  </script>
+</body>
+</html>
